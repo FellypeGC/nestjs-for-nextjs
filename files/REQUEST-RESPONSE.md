@@ -17,7 +17,7 @@ GET / POST / PATCH / PUT / DELETE / HEAD / OPTIONS / CONNECT / TRACE
 /users/me/password   PATCH       Update password            JWT
 
 /posts/              GET         View all posts             Public
-/posts/[slug]        GET         View a post                Public
+/posts/[id]        GET         View a post                Public
 /posts/me            POST        Create post                JWT
 /posts/me            GET         View a user's posts         JWT
 /posts/me/[id]       GET         View a user's post          JWT
