@@ -1,4 +1,34 @@
-# Request <-> Response
+# Request <-> Response - English (Inglês)
+
+http://localhost:3000/posts -> 80 HTTP or 443 HTTPS
+
+HTTP is the scheme (HTTP, HTTPS, FTP, etc.), localhost is the host (google.com, otaviomiranda.com.br, etc.), 3000 is the TCP port used for the connection, and /posts is the path to the resource.
+
+```
+Read  Create  Update  Delete
+GET / POST / PATCH / PUT / DELETE / HEAD / OPTIONS / CONNECT / TRACE
+
+/auth/login          POST        Authenticate user          Public
+
+/users/              POST        Create user                Public
+/users/me            PATCH       Update user                JWT
+/users/me            DELETE      Delete user                JWT
+/users/me            GET         View user data             JWT
+/users/me/password   PATCH       Update password            JWT
+
+/posts/              GET         View all posts             Public
+/posts/[slug]        GET         View a post                Public
+/posts/me            POST        Create post                JWT
+/posts/me            GET         View a user's posts         JWT
+/posts/me/[id]       GET         View a user's post          JWT
+/posts/me/[id]       PATCH       Update a post              JWT
+/posts/me/[id]       DELETE      Delete a post               JWT
+
+/upload              POST        Upload image               JWT
+/uploads/img.jpg     GET/NGINX   View image                 Public
+```
+
+# Request <-> Response - Português (Portuguese)
 
 http://localhost:3000/posts -> 80 HTTP ou 443 HTTPS
 
