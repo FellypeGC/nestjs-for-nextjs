@@ -7,6 +7,6 @@ export class AuthController {
 
   @Post('login')
   login() {
-    return 'Hello from AuthController';
+    return this.authService.doLogin();
   }
 }
