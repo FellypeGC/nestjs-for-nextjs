@@ -6,5 +6,3 @@ export class AuthService {
     return 'Hello from AuthService';
   }
 }
-
-// TO-DO: Nest CLI
