@@ -10,19 +10,19 @@ GET / POST / PATCH / PUT / DELETE / HEAD / OPTIONS / CONNECT / TRACE
 
 /auth/login          POST        Authenticate user          Public
 
-/users/              POST        Create user                Public
-/users/me            PATCH       Update user                JWT
-/users/me            DELETE      Delete user                JWT
-/users/me            GET         View user data             JWT
-/users/me/password   PATCH       Update password            JWT
+/user/              POST        Create user                Public
+/user/me            PATCH       Update user                JWT
+/user/me            DELETE      Delete user                JWT
+/user/me            GET         View user data             JWT
+/user/me/password   PATCH       Update password            JWT
 
 /posts/              GET         View all posts             Public
-/posts/[id]          GET         View a post                Public
-/posts/me            POST        Create post                JWT
-/posts/me            GET         View a user's posts         JWT
-/posts/me/[id]       GET         View a user's post          JWT
-/posts/me/[id]       PATCH       Update a post              JWT
-/posts/me/[id]       DELETE      Delete a post               JWT
+/post/[id]          GET         View a post                Public
+/post/me            POST        Create post                JWT
+/post/me            GET         View a user's posts         JWT
+/post/me/[id]       GET         View a user's post          JWT
+/post/me/[id]       PATCH       Update a post              JWT
+/post/me/[id]       DELETE      Delete a post               JWT
 
 /upload              POST        Upload image               JWT
 /uploads/img.jpg     GET/NGINX   View image                 Public
